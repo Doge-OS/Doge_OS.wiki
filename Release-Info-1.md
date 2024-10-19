@@ -1,1 +1,1 @@
-Welcome to the Doge_OS wiki! The DogeOS Trailer Will Release In A Few Days And We Will Give The ISO Once The Release Date Is Over The Projected Release Date Is To Be Determined. We Reserve The Right To Delay The release date At Any Time Without Prior Notice.
+Welcome to the Doge_OS wiki! The DogeOS Trailer Will Release In A Few Days And We Will Give The ISO Once The Release Date Is Over. The Projected Release Date Is To Be Determined. We Reserve The Right To Delay The release date At Any Time Without Prior Notice.
